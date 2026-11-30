@@ -609,6 +609,7 @@
     .bar-folga{ width: 52px; font-size: 10px; }
   }
 </style>
+<link rel="stylesheet" href="neuro.css">
 </head>
 <body>
 
@@ -617,15 +618,21 @@
   <div class="sweep"></div>
   <div class="hero-inner">
     <div class="eyebrow">Serviço de ultrassonografia · residência</div>
-    <h1>Escala de plantões</h1>
-    <p class="sub">Divida as agendas de USG por turno, atribua os residentes e acompanhe o contador para manter o rodízio igualitário a cada mês.</p>
+    <div class="topic-switch" id="topic-switch">
+      <button data-topic="usg" class="active">Escala USG</button>
+      <button data-topic="neuro">Estágio de Neuro</button>
+    </div>
+    <h1 id="hero-title">Escala de plantões</h1>
+    <p class="sub" id="hero-sub">Divida as agendas de USG por turno, atribua os residentes e acompanhe o contador para manter o rodízio igualitário a cada mês.</p>
     <div class="conn" id="conn"><span class="led"></span><span id="conn-text">Conectando ao banco de dados…</span><button id="undo-btn" disabled>↺ Desfazer</button></div>
     <div class="auth-bar" id="auth-bar"></div>
     <div class="roster" id="roster"></div>
   </div>
 </div>
 
-<div class="wrap">
+<div class="wrap" id="neuro"></div>
+
+<div class="wrap" id="usg-wrap">
   <div class="month-bar" id="month-bar"></div>
   <div class="tabs" id="tabs"></div>
   <div id="weeks"></div>
@@ -2435,6 +2442,7 @@ if('serviceWorker' in navigator){
   });
 }
 </script>
+<script src="neuro.js"></script>
 
 </body>
 </html>

@@ -1,8 +1,10 @@
-const CACHE_NAME = 'escala-usg-v1';
+const CACHE_NAME = 'escala-usg-v2';
 const SHELL_FILES = [
   './',
   './index.html',
   './firebase-config.js',
+  './neuro.js',
+  './neuro.css',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png'

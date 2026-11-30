@@ -12,6 +12,11 @@ Hospedagem gratuita no Vercel.
 - Criar a escala de um novo mês a qualquer momento (botão "+ novo mês"); as semanas são geradas automaticamente.
 - Adicionar ou remover residentes da equipe (botão "+ residente" e "×" em cada nome).
 - **Login com Google exigido apenas para editar** — a visualização de toda a escala e dos relatórios é livre para qualquer pessoa, sem login.
+- **Estágio de Neuro** (aba "Estágio de Neuro" no topo, ou o link `/#neuro`) — escala mensal de consoles e liberações entre Pedro e Narelly:
+  - três visões da mesma escala (Dividido, Limpo, Espelhado): o que muda em uma aparece nas outras e para todo mundo com o site aberto;
+  - arraste um card para a outra pessoa no mesmo turno para trocar; consoles têm uma pessoa só, liberações podem ter as duas;
+  - contador por tipo de atividade, feriados marcados por dia e "+ novo mês" continuando o rodízio semanal;
+  - código em `neuro.js` / `neuro.css`; dados em `escala/neuro_meta` e `escala/neuro_<AAAA-MM>` no Firestore (mesma coleção da escala USG, então as regras atuais já cobrem).
 - **Instalável como app (PWA)** — dá para adicionar à tela inicial do celular e abrir como um aplicativo, sem barra de navegador.
 
 ## Instalar como app no celular
